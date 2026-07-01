@@ -124,6 +124,7 @@ The backend currently exposes standard platform health checks. A full OpenAPI / 
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`).
 4. Push to the branch (`git push origin feature/AmazingFeature`).
 5. Open a Pull Request.
+6. Right now it will take time to finish as I'm working full time job.
 
 Please make sure to run `ruff`, `black`, and `mypy` on all Python code before committing.
 
